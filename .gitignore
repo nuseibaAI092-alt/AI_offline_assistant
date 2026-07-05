@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Our chat history (so your personal chats stay private!)
+chat_history.json
+notes.json
+
+# VS Code settings (optional)
+.vscode/
